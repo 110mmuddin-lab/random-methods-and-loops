@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Random Numbers Project</h2>
+
+<p id="output"></p>
+
+<script>
+// 1. Print a random set of numbers using a loop
+let numbers = "";
+for (let i = 0; i < 5; i++) {
+    numbers += Math.random() + "<br>";
+}
+
+// 2. Print the current date
+let currentDate = new Date();
+
+// 3. Print a rounded random number
+let roundedRandom = Math.round(Math.random() * 100);
+
+// Display everything
+document.getElementById("output").innerHTML =
+    "<b>Random Numbers:</b><br>" + numbers +
+    "<br><b>Current Date:</b> " + currentDate +
+    "<br><br><b>Rounded Random Number:</b> " + roundedRandom;
+</script>
+
+</body>
+</html>
